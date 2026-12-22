@@ -2,7 +2,7 @@
 
 **Software Engineer at Visa**, working on payment security services and AI developer tooling. San Francisco Bay Area.
 
-[LinkedIn](https://www.linkedin.com/in/arley-peter) · [Email](mailto:danielpeter2009@hotmail.com) · English, Português, Español
+[LinkedIn](https://www.linkedin.com/in/arley-peter) · English, Português, Español
 
 I build backend systems, the platforms they run on, and AI agents that take the repetitive parts out of engineering work. Outside my day job I build healthcare and business software, and I contribute to open source around AI agents and MCP.
 
