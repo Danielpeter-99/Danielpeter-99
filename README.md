@@ -1,8 +1,11 @@
-# Hi, I'm Arley 👋
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" width="100%" alt="Arley Peter, Software Engineer at Visa. Payment security, Kubernetes, AI developer tooling.">
+</picture>
+</p>
 
-**Software Engineer at Visa**, working on payment security services and AI developer tooling. San Francisco Bay Area.
-
-[LinkedIn](https://www.linkedin.com/in/arley-peter) · English, Português, Español
+San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/arley-peter) · English, Português, Español
 
 I build backend systems, the platforms they run on, and AI agents that take the repetitive parts out of engineering work. Outside my day job I build healthcare and business software, and I contribute to open source around AI agents and MCP.
 
